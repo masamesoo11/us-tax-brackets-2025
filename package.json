@@ -1,5 +1,5 @@
 {
-  "name": "us-tax-brackets-2025",
+  "name": "@mesoofito214/us-tax-brackets-2025",
   "version": "1.0.0",
   "description": "2025 US Federal & State Tax Brackets Data - Free tax calculator utility with accurate tax brackets for all 50 states. Powered by TheTaxCalc.com",
   "main": "index.js",
