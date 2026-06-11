@@ -1,0 +1,40 @@
+{
+  "name": "us-tax-brackets-2025",
+  "version": "1.0.0",
+  "description": "2025 US Federal & State Tax Brackets Data - Free tax calculator utility with accurate tax brackets for all 50 states. Powered by TheTaxCalc.com",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "tax",
+    "tax-brackets",
+    "tax-calculator",
+    "federal-tax",
+    "state-tax",
+    "us-tax",
+    "irs",
+    "income-tax",
+    "tax-rates",
+    "2025-tax",
+    "thetaxcalc",
+    "tax-estimator",
+    "paycheck-calculator",
+    "salary-calculator",
+    "tax-refund"
+  ],
+  "author": "TheTaxCalc <info@thetaxcalc.com> (https://thetaxcalc.com)",
+  "homepage": "https://thetaxcalc.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/masamesoo11/us-tax-brackets-2025"
+  },
+  "bugs": {
+    "url": "https://github.com/masamesoo11/us-tax-brackets-2025/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
